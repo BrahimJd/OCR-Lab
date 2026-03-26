@@ -12,7 +12,6 @@ A desktop OCR application supporting multiple vision-language models with easy m
 
 ## Requirements
 
-- Linux
 - Python 3.10+
 - Ollama daemon (for Qwen backend)
 
@@ -29,8 +28,12 @@ A desktop OCR application supporting multiple vision-language models with easy m
 
    ```bash
    python -m venv .venv
-   source .venv/bin/activate
    ```
+
+   Activate it:
+
+   - **Linux/macOS**: `source .venv/bin/activate`
+   - **Windows**: `.venv\Scripts\activate`
 
 3. **Install dependencies**
 
